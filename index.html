@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>BPL Voter 2025 Search</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    margin:15px;
+    background:#f5f5f5;
+}
+
+h2{
+    text-align:center;
+}
+
+.controls{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+select,input{
+    padding:10px;
+    font-size:16px;
+}
+
+input{
+    flex:1;
+}
+
+.card{
+    background:white;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:8px;
+    box-shadow:0 1px 3px rgba(0,0,0,0.1);
+}
+
+.label{
+    font-weight:bold;
+}
+
+.count{
+    margin-bottom:10px;
+    color:#666;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>BPL Voter 2025 Search</h2>
+
+<div class="controls">
+
+<select id="searchType">
+    <option value="all">All Fields</option>
+    <option value="name">Name</option>
+    <option value="epic">EPIC</option>
+    <option value="house_no">House Number</option>
+    <option value="father_name">Father Name</option>
+</select>
+
+<input
+    type="text"
+    id="searchBox"
+    placeholder="Search..."
+>
+
+</div>
+
+</div>
+
+<input
+    type="text"
+    id="filterBox"
+    placeholder="Filter current results..."
+>
+
+
+<div class="count" id="count"></div>
+
+<div id="results"></div>
+<div id="pagination" style="margin-top:15px;"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
